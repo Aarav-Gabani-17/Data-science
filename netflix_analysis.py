@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df=pd.read_csv(".venv/project-working/netflix_titles.csv") # we have to give relative path if file is in subfolder of current working directory
+df=pd.read_csv("project-working/netflix_titles.csv") # we have to give relative path if file is in subfolder of current working directory
 
 """             # First we will get overview and columns of data
 
@@ -161,6 +161,8 @@ per_year_count=year.value_counts().sort_index()
 print(per_year_count)
 plt.plot(per_year_count.index,per_year_count.values,color="red",marker='o',markersize='4')
 plt.title('count vs year',fontweight='bold')
+plt.xlabel('year')
+plt.ylabel('count')
 plt.show()
 
 #?   Q6  : line graph for Movies and TV shows released from 2010 onwards ...
